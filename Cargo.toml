@@ -1,0 +1,9 @@
+[package]
+name = "rust_programming"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "rust_programming"
+path = "main.rs"
+
